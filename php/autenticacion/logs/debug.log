@@ -476,3 +476,9 @@
 [2026-11-10 05:04:01] === intento login ===
 [2026-11-10 05:04:01] Usuario: petergelio
 [2026-11-10 05:04:01] Usuario no encontrado para: petergelio
+[2026-11-20 13:44:53] === intento login ===
+[2026-11-20 13:44:53] Usuario: Diego Martin
+[2026-11-20 13:44:53] === DEBUG LOGIN ===
+[2026-11-20 13:44:53] Hash BD: $2y$10$84QtwAVktx8C/VN2oVYRReCwO9P7ON6LSM2fJBp4Us13UYp0hGwVi
+[2026-11-20 13:44:53] Hash length: 60
+[2026-11-20 13:44:53] Login exitoso para usuario_id=53 rol=usuario
