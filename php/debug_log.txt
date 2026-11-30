@@ -3495,3 +3495,480 @@ ado. Continuando.
 [2026-11-20 15:54:47] Google_Client no disponible.
 [2026-11-20 15:54:51] vendor/autoload.php no encontrado. Continuando.
 [2026-11-20 15:54:51] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[2026-11-28 17:37:49] Google_Client no disponible.
+[28-Nov-2026 17:37:49 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 17:38:56] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:38:56] Google_Client no disponible.
+[2026-11-28 17:38:56] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:38:56] Google_Client no disponible.
+[2026-11-28 17:39:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:39:00] Google_Client no disponible.
+[2026-11-28 17:39:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:39:00] Google_Client no disponible.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[28-Nov-2026 17:44:38 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 17:44:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 17:44:38] Google_Client no disponible.
+[2026-11-28 18:19:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:19:37] Google_Client no disponible.
+[2026-11-28 18:19:37] Google_Client no disponible.
+[2026-11-28 18:19:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:19:38] Google_Client no disponible.
+[28-Nov-2026 18:19:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\api_calendario.php(37): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[28-Nov-2026 18:19:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\get_user.php(9): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[28-Nov-2026 18:19:42 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\api_noticias.php(50): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[2026-11-28 18:25:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:00] Google_Client no disponible.
+[2026-11-28 18:25:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:00] Google_Client no disponible.
+[2026-11-28 18:25:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:00] Google_Client no disponible.
+[28-Nov-2026 18:25:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\api_calendario.php(37): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[28-Nov-2026 18:25:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\get_user.php(9): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[28-Nov-2026 18:25:04 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue))
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\api_noticias.php(50): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5-trabajar\php\config.php on line 80
+[2026-11-28 18:25:20] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:20] Google_Client no disponible.
+[28-Nov-2026 18:25:21 Europe/Berlin] ----------------------------------------
+[28-Nov-2026 18:25:21 Europe/Berlin] LOGIN GOOGLE
+[28-Nov-2026 18:25:21 Europe/Berlin] Email: juan.andfigueroa2007@gmail.com
+[28-Nov-2026 18:25:21 Europe/Berlin] Picture: https://lh3.googleusercontent.com/a/ACg8ocKhsu_DwqBBO3B-LYJBr8YL-VwbmlGv_S6OG-NPwzTfVyzKVA=s96-c
+[28-Nov-2026 18:25:21 Europe/Berlin] IMAGEN DESCARGADA CORRECTAMENTE
+[28-Nov-2026 18:25:21 Europe/Berlin] HTTP: 200
+[28-Nov-2026 18:25:21 Europe/Berlin] MIME: image/png
+[28-Nov-2026 18:25:21 Europe/Berlin] BYTES: 812
+[28-Nov-2026 18:25:21 Europe/Berlin] Usuario actualizado correctamente. ID: 44
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[28-Nov-2026 18:25:22 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:22] Google_Client no disponible.
+[2026-11-28 18:25:25] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:25] Google_Client no disponible.
+[2026-11-28 18:25:25] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:25] Google_Client no disponible.
+[2026-11-28 18:25:25] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:25] Google_Client no disponible.
+[2026-11-28 18:25:25] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:25] Google_Client no disponible.
+[28-Nov-2026 18:25:25 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:25:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:26] Google_Client no disponible.
+[2026-11-28 18:25:34] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:34] Google_Client no disponible.
+[2026-11-28 18:25:40] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:40] Google_Client no disponible.
+[2026-11-28 18:25:40] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:25:40] Google_Client no disponible.
+[2026-11-28 18:26:14] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:14] Google_Client no disponible.
+[2026-11-28 18:26:17] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:17] Google_Client no disponible.
+[2026-11-28 18:26:18] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:18] Google_Client no disponible.
+[2026-11-28 18:26:18] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:18] Google_Client no disponible.
+[2026-11-28 18:26:18] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:18] Google_Client no disponible.
+[28-Nov-2026 18:26:18 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:26:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:52] Google_Client no disponible.
+[2026-11-28 18:26:56] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:56] Google_Client no disponible.
+[2026-11-28 18:26:56] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:56] Google_Client no disponible.
+[2026-11-28 18:26:57] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:57] Google_Client no disponible.
+[2026-11-28 18:26:57] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:26:57] Google_Client no disponible.
+[28-Nov-2026 18:26:57 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:27:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:02] Google_Client no disponible.
+[2026-11-28 18:27:02] Google_Client no disponible.
+[2026-11-28 18:27:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:02] Google_Client no disponible.
+[28-Nov-2026 18:27:02 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:27:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:02] Google_Client no disponible.
+[2026-11-28 18:27:04] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:04] Google_Client no disponible.
+[2026-11-28 18:27:04] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:04] Google_Client no disponible.
+[28-Nov-2026 18:27:04 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-28 18:27:04] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:04] Google_Client no disponible.
+[2026-11-28 18:27:04] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:27:04] Google_Client no disponible.
+[2026-11-28 18:28:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:28:29] Google_Client no disponible.
+[2026-11-28 18:28:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:28:29] Google_Client no disponible.
+[2026-11-28 18:28:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-28 18:28:29] Google_Client no disponible.
+[28-Nov-2026 18:28:29 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 20:23:03] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:23:03] Google_Client no disponible.
+[2026-11-29 20:23:05] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:23:05] Google_Client no disponible.
+[2026-11-29 20:23:06] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:23:06] Google_Client no disponible.
+[2026-11-29 20:23:06] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:23:06] Google_Client no disponible.
+[29-Nov-2026 20:23:06 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 20:24:31] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:24:31] Google_Client no disponible.
+[2026-11-29 20:27:58] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:27:58] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:27:58] Google_Client no disponible.
+[2026-11-29 20:27:58] Google_Client no disponible.
+[2026-11-29 20:27:58] Google_Client no disponible.
+[29-Nov-2026 20:27:58 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 20:28:00] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:28:00] Google_Client no disponible.
+[2026-11-29 20:34:46] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:34:46] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 20:34:46] Google_Client no disponible.
+[2026-11-29 20:34:46] Google_Client no disponible.
+[2026-11-29 20:34:46] Google_Client no disponible.
+[29-Nov-2026 20:34:46 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:03:03] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:03] Google_Client no disponible.
+[2026-11-29 21:03:39] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:39] Google_Client no disponible.
+[2026-11-29 21:03:39] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:39] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:39] Google_Client no disponible.
+[2026-11-29 21:03:39] Google_Client no disponible.
+[29-Nov-2026 21:03:39 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:03:49] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:49] Google_Client no disponible.
+[29-Nov-2026 21:03:50 Europe/Berlin] ----------------------------------------
+[29-Nov-2026 21:03:50 Europe/Berlin] LOGIN GOOGLE
+[29-Nov-2026 21:03:50 Europe/Berlin] Email: juan.andfigueroa2007@gmail.com
+[29-Nov-2026 21:03:50 Europe/Berlin] Picture: https://lh3.googleusercontent.com/a/ACg8ocKhsu_DwqBBO3B-LYJBr8YL-VwbmlGv_S6OG-NPwzTfVyzKVA=s96-c
+[29-Nov-2026 21:03:50 Europe/Berlin] IMAGEN DESCARGADA CORRECTAMENTE
+[29-Nov-2026 21:03:50 Europe/Berlin] HTTP: 200
+[29-Nov-2026 21:03:50 Europe/Berlin] MIME: image/png
+[29-Nov-2026 21:03:50 Europe/Berlin] BYTES: 812
+[29-Nov-2026 21:03:50 Europe/Berlin] Usuario actualizado correctamente. ID: 54
+[2026-11-29 21:03:50] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:50] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:50] Google_Client no disponible.
+[2026-11-29 21:03:50] Google_Client no disponible.
+[2026-11-29 21:03:50] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:50] Google_Client no disponible.
+[2026-11-29 21:03:50] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:50] Google_Client no disponible.
+[29-Nov-2026 21:03:50 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:03:53] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:53] Google_Client no disponible.
+[2026-11-29 21:03:53] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:03:53] Google_Client no disponible.
+[2026-11-29 21:10:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:26] Google_Client no disponible.
+[2026-11-29 21:10:26] Google_Client no disponible.
+[2026-11-29 21:10:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:26] Google_Client no disponible.
+[2026-11-29 21:10:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:26] Google_Client no disponible.
+[29-Nov-2026 21:10:26 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:28] Google_Client no disponible.
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:28] Google_Client no disponible.
+[29-Nov-2026 21:10:28 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:28] Google_Client no disponible.
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:28] Google_Client no disponible.
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:28] Google_Client no disponible.
+[2026-11-29 21:10:28] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:29] Google_Client no disponible.
+[2026-11-29 21:10:59] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:59] Google_Client no disponible.
+[2026-11-29 21:10:59] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:59] Google_Client no disponible.
+[2026-11-29 21:10:59] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:10:59] Google_Client no disponible.
+[2026-11-29 21:11:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:11:02] Google_Client no disponible.
+[2026-11-29 21:11:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:11:02] Google_Client no disponible.
+[2026-11-29 21:11:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:11:02] Google_Client no disponible.
+[2026-11-29 21:11:02] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:11:02] Google_Client no disponible.
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[29-Nov-2026 21:12:21 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:12:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:12:21] Google_Client no disponible.
+[2026-11-29 21:15:51] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:15:51] Google_Client no disponible.
+[2026-11-29 21:15:51] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:15:51] Google_Client no disponible.
+[2026-11-29 21:15:51] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:15:51] Google_Client no disponible.
+[2026-11-29 21:15:51] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:15:51] Google_Client no disponible.
+[29-Nov-2026 21:15:51 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:16:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:26] Google_Client no disponible.
+[2026-11-29 21:16:26] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:26] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[29-Nov-2026 21:16:29 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:29] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:29] Google_Client no disponible.
+[2026-11-29 21:16:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:37] Google_Client no disponible.
+[2026-11-29 21:16:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:16:37] Google_Client no disponible.
+[2026-11-29 21:17:12] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:12] Google_Client no disponible.
+[2026-11-29 21:17:12] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:12] Google_Client no disponible.
+[29-Nov-2026 21:17:12 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[29-Nov-2026 21:17:32 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:32] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:32] Google_Client no disponible.
+[2026-11-29 21:17:34] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:34] Google_Client no disponible.
+[2026-11-29 21:17:34] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:34] Google_Client no disponible.
+[2026-11-29 21:17:47] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:47] Google_Client no disponible.
+[2026-11-29 21:17:47] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:47] Google_Client no disponible.
+[2026-11-29 21:17:58] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:58] Google_Client no disponible.
+[2026-11-29 21:17:58] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:17:58] Google_Client no disponible.
+[2026-11-29 21:26:13] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:13] Google_Client no disponible.
+[2026-11-29 21:26:13] Google_Client no disponible.
+[2026-11-29 21:26:13] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:13] Google_Client no disponible.
+[2026-11-29 21:26:13] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:13] Google_Client no disponible.
+[2026-11-29 21:26:13] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:13] Google_Client no disponible.
+[29-Nov-2026 21:26:13 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:26:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:37] Google_Client no disponible.
+[29-Nov-2026 21:26:37 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:26:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:37] Google_Client no disponible.
+[2026-11-29 21:26:37] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:37] Google_Client no disponible.
+[2026-11-29 21:26:38] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:38] Google_Client no disponible.
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[29-Nov-2026 21:26:41 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[2026-11-29 21:26:41] vendor/autoload.php no encontrado. Continuando.
+[2026-11-29 21:26:41] Google_Client no disponible.
+[2026-11-30 05:49:17] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:17] Google_Client no disponible.
+[2026-11-30 05:49:18] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:18] Google_Client no disponible.
+[2026-11-30 05:49:18] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:18] Google_Client no disponible.
+[30-Nov-2026 05:49:21 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\get_user.php(9): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[2026-11-30 05:49:21] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:21] Google_Client no disponible.
+[2026-11-30 05:49:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:22] Google_Client no disponible.
+[2026-11-30 05:49:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:22] Google_Client no disponible.
+[2026-11-30 05:49:22] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:22] Google_Client no disponible.
+[30-Nov-2026 05:49:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\api_calendario.php(37): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[30-Nov-2026 05:49:22 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\api_noticias.php(50): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[30-Nov-2026 05:49:25 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\get_user.php(9): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[30-Nov-2026 05:49:26 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\get_user.php(9): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[30-Nov-2026 05:49:26 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\api_calendario.php(37): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[30-Nov-2026 05:49:26 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\api_noticias.php(50): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[2026-11-30 05:49:34] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:34] Google_Client no disponible.
+[30-Nov-2026 05:49:38 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: No se puede establecer una conexión ya que el equipo de destino denegó expresamente dicha conexión in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php:80
+Stack trace:
+#0 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php(80): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'web-escolar')
+#1 C:\xampp\htdocs\PaginaWeb-EESTN-5\php\perfil\registrar_google.php(19): require_once('C:\\xampp\\htdocs...')
+#2 {main}
+  thrown in C:\xampp\htdocs\PaginaWeb-EESTN-5\php\config.php on line 80
+[2026-11-30 05:49:50] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:50] Google_Client no disponible.
+[30-Nov-2026 05:49:51 Europe/Berlin] ----------------------------------------
+[30-Nov-2026 05:49:51 Europe/Berlin] LOGIN GOOGLE
+[30-Nov-2026 05:49:51 Europe/Berlin] Email: juan.andfigueroa2007@gmail.com
+[30-Nov-2026 05:49:51 Europe/Berlin] Picture: https://lh3.googleusercontent.com/a/ACg8ocKhsu_DwqBBO3B-LYJBr8YL-VwbmlGv_S6OG-NPwzTfVyzKVA=s96-c
+[30-Nov-2026 05:49:51 Europe/Berlin] IMAGEN DESCARGADA CORRECTAMENTE
+[30-Nov-2026 05:49:51 Europe/Berlin] HTTP: 200
+[30-Nov-2026 05:49:51 Europe/Berlin] MIME: image/png
+[30-Nov-2026 05:49:51 Europe/Berlin] BYTES: 812
+[30-Nov-2026 05:49:51 Europe/Berlin] Usuario actualizado correctamente. ID: 54
+[2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:52] Google_Client no disponible.
+[2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:52] Google_Client no disponible.
+[2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:52] Google_Client no disponible.
+[30-Nov-2026 05:49:52 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:52] Google_Client no disponible.
+[2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
+[2026-11-30 05:49:52] Google_Client no disponible.
