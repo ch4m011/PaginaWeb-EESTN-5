@@ -61,18 +61,18 @@ INSERT INTO usuarios (
     deletion_token
 )
 SELECT
-    33,
-    'Juan Andrés Figueroa',
-    'jaafigueroarabanales@eest5.com',
-    '$2y$10$CJerzvnmJ/y5AsgGJaBUXOD31MjyCbju/4w1qL2Xmiu8l6vFoXLQK',
+    1,
+    'Admin',
+    'admineest5@gmail.com',
+    '$2y$10$/vJTvJ70GWxFws2OFmg2TO4.fnBAsXZRFxezMNg6AqjkZmBKPV0Ty', --Contraseña: "Admin123-"
     NULL,
-    'usuario',
+    'admin',
     'manual',
     NULL,
     NULL,
     NULL,
     NULL,
-    '2025-11-10 17:03:35',
+    '2026-11-30 21:56:47',
     NULL,
     1,
     NULL,
@@ -80,5 +80,5 @@ SELECT
 WHERE NOT EXISTS (
     SELECT 1
     FROM usuarios
-    WHERE id = 33
+    WHERE id = 1
 );

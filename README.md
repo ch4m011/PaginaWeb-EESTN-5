@@ -90,6 +90,11 @@ Notas:
 - `php/config.php` deja `display_errors` activado y tiene un `GOOGLE_CLIENT_SECRET` de ejemplo en el código. Para producción: apagar los errores en pantalla, mover el secret a `.env` y restringir el CORS de `.htaccess`.
 - No usar `root` sin contraseña en producción.
 
+## Cuenta de administrador principal
+
+- Nombre: "Admin"
+- Contraseña: "Admin123-" (Cambiar contraseña al usar)
+
 ## Documentación adicional
 
 - [`CAMBIOS.md`](CAMBIOS.md): qué se eliminó o unificó en la refactorización, y pendientes detectados (sección 8).

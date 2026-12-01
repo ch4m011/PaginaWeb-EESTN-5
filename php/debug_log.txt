@@ -3972,3 +3972,58 @@ Stack trace:
 [2026-11-30 05:49:52] Google_Client no disponible.
 [2026-11-30 05:49:52] vendor/autoload.php no encontrado. Continuando.
 [2026-11-30 05:49:52] Google_Client no disponible.
+[2026-12-01 01:03:10] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:03:10] Google_Client no disponible.
+[2026-12-01 01:03:10] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:03:10] Google_Client no disponible.
+[01-Dec-2026 01:03:10 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 01:03:10] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:03:10] Google_Client no disponible.
+[2026-12-01 01:56:30] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:30] Google_Client no disponible.
+[01-Dec-2026 01:56:30 Europe/Berlin] registrar_usuario: La contraseña debe contener al menos una letra mayúscula.
+[2026-12-01 01:56:34] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:34] Google_Client no disponible.
+[01-Dec-2026 01:56:34 Europe/Berlin] registrar_usuario: La contraseña debe contener al menos un carácter especial.
+[2026-12-01 01:56:47] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:47] Google_Client no disponible.
+[2026-12-01 01:56:51] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:51] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:51] Google_Client no disponible.
+[2026-12-01 01:56:51] Google_Client no disponible.
+[01-Dec-2026 01:56:51 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 01:56:51] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:51] Google_Client no disponible.
+[2026-12-01 01:56:51] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:51] Google_Client no disponible.
+[2026-12-01 01:56:51] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:56:51] Google_Client no disponible.
+[2026-12-01 01:58:21] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:58:21] Google_Client no disponible.
+[2026-12-01 01:58:21] Google_Client no disponible.
+[2026-12-01 01:58:21] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:58:21] Google_Client no disponible.
+[2026-12-01 01:58:21] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 01:58:21] Google_Client no disponible.
+[01-Dec-2026 01:58:21 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 02:02:38] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:38] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:38] Google_Client no disponible.
+[01-Dec-2026 02:02:38 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 02:02:38] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:38] Google_Client no disponible.
+[2026-12-01 02:02:38] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:38] Google_Client no disponible.
+[2026-12-01 02:02:41] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:41] Google_Client no disponible.
+[2026-12-01 02:02:41] Google_Client no disponible.
+[2026-12-01 02:02:41] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:41] Google_Client no disponible.
+[01-Dec-2026 02:02:41 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 02:02:42] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:42] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:42] Google_Client no disponible.
+[2026-12-01 02:02:42] Google_Client no disponible.
+[01-Dec-2026 02:02:42 Europe/Berlin] [api_calendario] auto-sync error: Illegal mix of collations (utf8mb4_unicode_ci,IMPLICIT) and (utf8mb4_general_ci,IMPLICIT) for operation '='
+[2026-12-01 02:02:42] vendor/autoload.php no encontrado. Continuando.
+[2026-12-01 02:02:42] Google_Client no disponible.
